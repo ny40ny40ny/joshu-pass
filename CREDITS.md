@@ -37,4 +37,4 @@ Contains information from OpenStreetMap, which is made available here under the 
 
 ## 商標 / Trademarks
 
-Car and manufacturer names are used only to identify the vehicles and may be trademarks of their respective owners. This free, unofficial project is not affiliated with, sponsored by or endorsed by any manufacturer, or by the owners of any anime, manga or game. No logos are used.
+Car and manufacturer names are used only to identify the vehicles and may be trademarks of their respective owners. This free, unofficial project is not affiliated with, sponsored by or endorsed by any manufacturer, or by the owners of any anime, manga or game. No car manufacturer logos are used. Claude and the Claude logo on the start screen are trademarks of Anthropic; this game was made with Claude Opus 5.6, but it is not affiliated with, sponsored by or endorsed by Anthropic.
